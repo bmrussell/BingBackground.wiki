@@ -6,4 +6,6 @@
 * Add settings for description font & size to config
 * Automatically set description text colour to complementary color for image portion it is placed over
 * Add config setting for chosing other than .bmp image formats to save files 
-* allow running without presenting console window
+* Allow running without presenting console window
+* Add option to push image to smartphone via pushbullet
+
